@@ -12,3 +12,5 @@ Create a NestJS boilerplate application and implement a simple GET API endpoint:
 {
   "message": "Hello World"
 }
+
+## Pull Request Created for Task 2 Review
